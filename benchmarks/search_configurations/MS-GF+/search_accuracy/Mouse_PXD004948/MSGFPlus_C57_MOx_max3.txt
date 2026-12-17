@@ -1,0 +1,9 @@
+# MS-GF+ modification configuration for the 9-species search-accuracy benchmark.
+# Maximum number of variable modifications per peptide.
+NumMods=3
+
+# Fixed carbamidomethylation on cysteine (+57.021464 Da).
+57.021464,C,fix,any,Carbamidomethyl
+
+# Variable oxidation on methionine (+15.994915 Da).
+15.994915,M,opt,any,Oxidation

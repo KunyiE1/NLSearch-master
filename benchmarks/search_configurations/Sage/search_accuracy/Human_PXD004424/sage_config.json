@@ -1,0 +1,67 @@
+{
+  "database": {
+    "fasta": "inputs/for_human_test_inscope_peptide.fasta",
+    "enzyme": {
+      "cleave_at": "$",
+      "restrict": null,
+      "c_terminal": true,
+      "semi_enzymatic": false,
+      "missed_cleavages": 0,
+      "min_len": 7,
+      "max_len": 32
+    },
+    "generate_decoys": false,
+    "decoy_tag": "DECOY_",
+    "peptide_min_mass": 0.0,
+    "peptide_max_mass": 10000.0,
+    "static_mods": {
+      "C": 57.02146
+    },
+    "variable_mods": {
+      "M": [
+        15.9949
+      ]
+    },
+    "max_variable_mods": 3,
+    "ion_kinds": [
+      "b",
+      "y"
+    ],
+    "min_ion_index": 2,
+    "fragment_min_mz": 150.0,
+    "fragment_max_mz": 2000.0,
+    "bucket_size": 8192
+  },
+  "precursor_tol": {
+    "ppm": [
+      -10,
+      10
+    ]
+  },
+  "fragment_tol": {
+    "ppm": [
+      -20,
+      20
+    ]
+  },
+  "isotope_errors": [
+    0,
+    0
+  ],
+  "precursor_charge": [
+    2,
+    4
+  ],
+  "min_peaks": 15,
+  "max_peaks": 150,
+  "min_matched_peaks": 4,
+  "deisotope": true,
+  "report_psms": 1,
+  "chimera": false,
+  "wide_window": false,
+  "predict_rt": true,
+  "mzml_paths": [
+    "inputs/high.human.PXD004424_len7_32_mod_within_scope_10000.mgf"
+  ],
+  "output_directory": "results/Sage_PXD004424"
+}

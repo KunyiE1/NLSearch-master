@@ -1,0 +1,9 @@
+# Install the appropriate PyTorch build for your CPU or GPU first.
+torch==2.4.0
+lightning==2.5.0
+lmdb==2.2.0
+numpy==1.26.4
+pandas==2.3.3
+pyteomics==4.7.5
+PyYAML==6.0.3
+tqdm==4.67.3

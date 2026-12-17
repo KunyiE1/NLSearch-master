@@ -1,0 +1,19 @@
+# Nine-species reference accuracy, not the target–decoy benchmark.
+Search:
+  precursor_ppm: 10.0
+  decoy_prefix: DECOY_
+  fdr: 1.0
+  batch_size: 256
+  spectra_per_batch: 16
+  prefix_cache_size: 100000
+  amp: false
+  top_k: 1
+  flush_every: 1000
+  min_score: 0.0
+  max_variable_mods: 3
+  min_pep_len: 7
+  max_pep_len: 32
+
+Mods:
+  fixed: "C:+57.021"
+  variable: "M:+15.995"

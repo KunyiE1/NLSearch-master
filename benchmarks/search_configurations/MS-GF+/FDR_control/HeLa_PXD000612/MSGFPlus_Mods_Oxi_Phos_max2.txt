@@ -1,0 +1,11 @@
+# MS-GF+ modifications for the HeLa phosphorylation-enriched FDR benchmark.
+# At most TWO variable modifications TOTAL per peptide (oxidation + phospho).
+# Fixed carbamidomethylation is not counted toward this limit.
+# Use -protocol 0 (Automatic); the name Phospho selects Phosphorylation.
+# If -numMods is also specified on the command line, set it to 2.
+
+NumMods=2
+
+C2H3N1O1,C,fix,any,Carbamidomethyl
+O1,M,opt,any,Oxidation
+H1O3P1,STY,opt,any,Phospho

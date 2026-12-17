@@ -1,0 +1,60 @@
+task: nlsearch
+Meta:
+  max_charge: 6
+  start_mz: 0.0
+  max_mz: 6000.0
+  max_npeaks: 256
+  cpu_pre_topk: 512
+  min_npeaks: 10
+  max_pep_len: 32
+  min_pep_len: 6
+  fragment_tolerance_ppm: 20.0
+  max_fragment_charge: 2
+  min_precursor_charge_for_z2: 3
+  approximate_offset_multiplier: 1.0005
+  approximate_loss_sigma_da: 0.05
+Model:
+  params:
+    cell_hidden_dim: 16
+    cell_embedding_dim: 16
+    cleavage_channels:
+    - 32
+    - 64
+    kernel_size: 3
+    head_hidden_dim: 32
+    dropout: 0.2
+Train:
+  batch_size: 1024
+  n_workers: 32
+  accumulate_grad_batches: 1
+  n_epochs: 50
+  lr: 0.00035
+  cache_path: null
+  rebuild_cache: false
+  epoch_samples: 3000000
+  val_samples: null
+  warmup_steps: null
+  warmup_epochs: 1
+  min_lr_ratio: 0.01
+  log_interval: 10
+  checkpoint_dir: null
+  save_every_n_steps: 500
+  keep_step_checkpoints: 5
+  keep_best_checkpoints: 3
+  accelerator: auto
+  devices: 1
+  strategy: auto
+  precision: 16-mixed
+  resume_from_checkpoint: null
+  early_stopping: true
+  early_stopping_patience: 5
+  early_stopping_min_delta: 0.0
+  seed: 42
+  deterministic: false
+  local_logger: csv
+  project_name: NLSearch
+  run_name: NLSearch
+  wandb: false
+  wandb_project: NLSearch
+  wandb_run_name: NLSearch
+  wandb_run_id: null

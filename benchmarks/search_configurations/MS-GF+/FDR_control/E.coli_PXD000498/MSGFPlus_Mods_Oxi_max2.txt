@@ -1,0 +1,8 @@
+# MS-GF+ modifications for the FDR-control experiments.
+# Fixed carbamidomethylation on C; variable oxidation on M.
+# At most two variable modifications per peptide.
+
+NumMods=2
+
+C2H3N1O1,C,fix,any,Carbamidomethyl
+O1,M,opt,any,Oxidation

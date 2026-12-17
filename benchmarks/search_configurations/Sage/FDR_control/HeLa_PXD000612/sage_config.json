@@ -1,0 +1,78 @@
+{
+  "database": {
+    "fasta": "inputs/Human_target_decoy_peptide.fasta",
+    "enzyme": {
+      "cleave_at": "$",
+      "restrict": null,
+      "c_terminal": true,
+      "semi_enzymatic": false,
+      "missed_cleavages": 0,
+      "min_len": 7,
+      "max_len": 32
+    },
+    "decoy_tag": "DECOY_",
+    "generate_decoys": false,
+    "peptide_min_mass": 500.0,
+    "peptide_max_mass": 5000.0,
+    "static_mods": {
+      "C": 57.02146
+    },
+    "variable_mods": {
+      "M": [
+        15.9949
+      ],
+      "S": [
+        79.96633
+      ],
+      "T": [
+        79.96633
+      ],
+      "Y": [
+        79.96633
+      ]
+    },
+    "max_variable_mods": 2,
+    "ion_kinds": [
+      "b",
+      "y"
+    ],
+    "min_ion_index": 2,
+    "fragment_min_mz": 150.0,
+    "fragment_max_mz": 2000.0,
+    "bucket_size": 8192
+  },
+  "precursor_tol": {
+    "ppm": [
+      -10,
+      10
+    ]
+  },
+  "fragment_tol": {
+    "ppm": [
+      -20,
+      20
+    ]
+  },
+  "isotope_errors": [
+    0,
+    0
+  ],
+  "precursor_charge": [
+    1,
+    4
+  ],
+  "min_peaks": 15,
+  "max_peaks": 150,
+  "min_matched_peaks": 4,
+  "deisotope": true,
+  "report_psms": 1,
+  "chimera": false,
+  "wide_window": false,
+  "predict_rt": true,
+  "mzml_paths": [
+    "inputs/20120224_EXQ5_KiSh_SA_LabelFree_HeLa_Phospho_EGF_rep1_Fr1_filtered_minpeak64.mgf",
+    "inputs/20120224_EXQ5_KiSh_SA_LabelFree_HeLa_Phospho_EGF_rep1_Fr2_filtered_minpeak64.mgf",
+    "inputs/20120224_EXQ5_KiSh_SA_LabelFree_HeLa_Phospho_EGF_rep1_Fr5_filtered_minpeak64.mgf"
+  ],
+  "output_directory": "results/Sage_PXD000612"
+}

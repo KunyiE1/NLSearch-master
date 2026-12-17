@@ -1,0 +1,3 @@
+spectrum_index	title	charge	pre_mz	sequence	search_result	target_sequence	neutral_mass	ppm_error	score	logit	protein_id	is_decoy	rank
+0	synthetic_1	2	451.2531	APELTGSVK	APELTGSVK		900.4916477	0.0007040598375177774	0.9999998807907104	16.12396812438965	SYNTH_1A	False	1
+1	synthetic_2	3	397.860684	GENMSTALPQK	GENM+15.995STALPQK		1190.5602237	0.00092477487406013	1.0	29.188884735107422	SYNTH_2A	False	1
